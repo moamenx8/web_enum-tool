@@ -119,8 +119,8 @@ apt install dirb
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/web-enum.git
-cd web-enum
+git clone https://github.com/moamenx8/web_enum-tool.git
+cd web_enum-tool
 
 # Make the script executable
 chmod +x web_enum.sh
